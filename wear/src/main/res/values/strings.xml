@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wear_app_name">EtherScope</string>
+
+    <!-- Onboarding / Permissions -->
+    <string name="wear_perm_title">EtherScope v1.0</string>
+    <string name="wear_perm_desc">Standalone wrist RF radar &amp; pinpointer. No phone required.</string>
+    <string name="wear_perm_grant_btn">Grant RF Sensors</string>
+    <string name="wear_perm_sim_btn">Demo Stand (SIM)</string>
+
+    <!-- Screen 1: Standalone Tactical Radar -->
+    <string name="wear_filter_all">ALL</string>
+    <string name="wear_filter_24">2.4</string>
+    <string name="wear_filter_5g">5G</string>
+    <string name="wear_filter_ble">BLE</string>
+    <string name="wear_filter_drone">UAV</string>
+    <string name="wear_mode_360">360°</string>
+    <string name="wear_mode_mw2">120°</string>
+    <string name="wear_scanning_air">SCAN</string>
+    <string name="wear_pilot_tag">PILOT</string>
+    <string name="wear_sim_badge">SIM</string>
+
+    <!-- Screen 2: Target List & Wrist Inspector -->
+    <string name="wear_targets_curved">%1$s • Targets: %2$d</string>
+    <string name="wear_targets_empty">No emitters in filter</string>
+    <string name="wear_geiger_locked">GEIGER</string>
+    <string name="wear_geiger_lock_btn">Geiger</string>
+    <string name="wear_geiger_unlock_btn">Mute</string>
+    <string name="wear_shadow_btn">360° Shadow</string>
+    <string name="wear_shadow_active">Spin %1$d/36</string>
+    <string name="wear_shadow_apply">Apply</string>
+    <string name="wear_shadow_stop">Stop</string>
+    <string name="wear_rpa_rotated">RPA ×%1$d</string>
+    <string name="wear_wall_los">LOS</string>
+    <string name="wear_wall_part">Door</string>
+    <string name="wear_wall_1w">1W</string>
+    <string name="wear_wall_2w">2W+</string>
+
+    <!-- Screen 3: Wrist Pinpointer ("Glove Probe") -->
+    <string name="wear_probe_curved">%1$s • PROBE 1–40cm</string>
+    <string name="wear_probe_tare_short">Tare 0</string>
+    <string name="wear_probe_us_short_off">US Mic</string>
+    <string name="wear_probe_us_short_on">US ON</string>
+    <string name="wear_probe_peak">Peak %1$.1f µT</string>
+    <string name="wear_probe_us_alert">US %1$.1f kHz</string>
+    <string name="wear_probe_piezo_alert">PIEZO %1$.1f kHz</string>
+    <string name="wear_probe_mag_alert">MAGNETIC HIT</string>
+    <string name="wear_probe_listening">FFT 48 kHz…</string>
+    <string name="wear_unit_ut">µT</string>
+
+    <!-- Screen 4: Watch Settings & Optional 2-RX -->
+    <string name="wear_settings_curved">%1$s • Config</string>
+    <string name="wear_set_force_wifi">Force Wi-Fi</string>
+    <string name="wear_set_wifi_turbo">Turbo 1.5s (ADB)</string>
+    <string name="wear_set_wifi_throttled">OS Limit 18s</string>
+    <string name="wear_set_lang_title">Language</string>
+    <string name="wear_lang_sys">System</string>
+    <string name="wear_lang_ru">Русский</string>
+    <string name="wear_lang_en">English</string>
+    <string name="wear_set_sim_title">Demo Stand</string>
+    <string name="wear_set_sim_sub">7 emitters + UAV</string>
+    <string name="wear_sim_step_btn">+Step</string>
+    <string name="wear_sim_turn_btn">+15°</string>
+    <string name="wear_set_audio_title">MW2 Speaker</string>
+    <string name="wear_set_anchor_title">2-RX Anchor</string>
+    <string name="wear_set_anchor_off">Standalone</string>
+    <string name="wear_set_anchor_on">4Hz • %1$d pkt</string>
+    <string name="wear_set_grant_perms">Permissions</string>
+    <string name="wear_set_clear_air">Clear Memory</string>
+
+    <!-- Optional 2-RX Foreground Notification -->
+    <string name="wear_notif_channel">EtherScope 2-RX Anchor</string>
+    <string name="wear_notif_title">EtherScope 2-RX Anchor</string>
+    <string name="wear_notif_text">Streaming BLE/Wi-Fi range batches to phone</string>
+</resources>

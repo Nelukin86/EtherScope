@@ -1,0 +1,39 @@
+# Local toolchains, SDK paths & IDE caches
+.toolchain/
+local.properties
+.gradle/
+.kotlin/
+.idea/
+*.iml
+.cxx/
+.externalNativeBuild/
+
+# Build outputs & packaged binaries (APKs are published via GitHub Releases)
+build/
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+output-metadata.json
+
+# Signing keys & credentials (NEVER commit!)
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+
+# Local documentation, unredacted live RF captures & OS/Office temp files
+Технический_паспорт_ПО_EtherScope.docx
+screenshots/
+docs/images/fig6_live_pixel10_radar.png
+docs/images/fig7_live_pixel10_modes.png
+docs/images/fig8_live_pixelwatch4_wear.png
+~$*
+.DS_Store
+Thumbs.db
+*.log

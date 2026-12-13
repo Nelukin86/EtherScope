@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wear_app_name">EtherScope</string>
+
+    <!-- Onboarding / Permissions -->
+    <string name="wear_perm_title">EtherScope v1.0</string>
+    <string name="wear_perm_desc">Автономный радиопеленгатор и щуп на запястье без смартфона.</string>
+    <string name="wear_perm_grant_btn">Разрешить эфир</string>
+    <string name="wear_perm_sim_btn">Демо-стенд (SIM)</string>
+
+    <!-- Screen 1: Standalone Tactical Radar -->
+    <string name="wear_filter_all">ALL</string>
+    <string name="wear_filter_24">2.4</string>
+    <string name="wear_filter_5g">5G</string>
+    <string name="wear_filter_ble">BLE</string>
+    <string name="wear_filter_drone">БПЛА</string>
+    <string name="wear_mode_360">360°</string>
+    <string name="wear_mode_mw2">120°</string>
+    <string name="wear_scanning_air">ПОИСК</string>
+    <string name="wear_pilot_tag">ПИЛОТ</string>
+    <string name="wear_sim_badge">SIM</string>
+
+    <!-- Screen 2: Target List & Wrist Inspector -->
+    <string name="wear_targets_curved">%1$s • Цели: %2$d</string>
+    <string name="wear_targets_empty">Нет целей в фильтре</string>
+    <string name="wear_geiger_locked">ГЕЙГЕР</string>
+    <string name="wear_geiger_lock_btn">Гейгер</string>
+    <string name="wear_geiger_unlock_btn">Тихо</string>
+    <string name="wear_shadow_btn">360° Тень</string>
+    <string name="wear_shadow_active">Круг %1$d/36</string>
+    <string name="wear_shadow_apply">Пеленг</string>
+    <string name="wear_shadow_stop">Стоп</string>
+    <string name="wear_rpa_rotated">RPA ×%1$d</string>
+    <string name="wear_wall_los">Прям.</string>
+    <string name="wear_wall_part">Дверь</string>
+    <string name="wear_wall_1w">1 ст.</string>
+    <string name="wear_wall_2w">2+ ст.</string>
+
+    <!-- Screen 3: Wrist Pinpointer ("Glove Probe") -->
+    <string name="wear_probe_curved">%1$s • ЩУП 1–40см</string>
+    <string name="wear_probe_tare_short">Ноль Tare</string>
+    <string name="wear_probe_us_short_off">УЗ микр.</string>
+    <string name="wear_probe_us_short_on">УЗ ВКЛ</string>
+    <string name="wear_probe_peak">Пик %1$.1f мкТл</string>
+    <string name="wear_probe_us_alert">УЗ %1$.1f кГц</string>
+    <string name="wear_probe_piezo_alert">ПЬЕЗО %1$.1f кГц</string>
+    <string name="wear_probe_mag_alert">МАГНИТ!</string>
+    <string name="wear_probe_listening">БПФ 48 кГц…</string>
+    <string name="wear_unit_ut">мкТл</string>
+
+    <!-- Screen 4: Watch Settings & Optional 2-RX -->
+    <string name="wear_settings_curved">%1$s • Опции</string>
+    <string name="wear_set_force_wifi">Принудит. Wi-Fi</string>
+    <string name="wear_set_wifi_turbo">Turbo 1.5с (ADB)</string>
+    <string name="wear_set_wifi_throttled">Лимит ОС 18с</string>
+    <string name="wear_set_lang_title">Язык часов</string>
+    <string name="wear_lang_sys">Системный</string>
+    <string name="wear_lang_ru">Русский</string>
+    <string name="wear_lang_en">English</string>
+    <string name="wear_set_sim_title">Демо-стенд</string>
+    <string name="wear_set_sim_sub">7 целей + БПЛА</string>
+    <string name="wear_sim_step_btn">+Шаг</string>
+    <string name="wear_sim_turn_btn">+15°</string>
+    <string name="wear_set_audio_title">Звук сонара</string>
+    <string name="wear_set_anchor_title">Репер 2-RX</string>
+    <string name="wear_set_anchor_off">Автономно</string>
+    <string name="wear_set_anchor_on">4Гц • %1$d пак.</string>
+    <string name="wear_set_grant_perms">Разрешения</string>
+    <string name="wear_set_clear_air">Сброс целей</string>
+
+    <!-- Optional 2-RX Foreground Notification -->
+    <string name="wear_notif_channel">Репер EtherScope 2-RX</string>
+    <string name="wear_notif_title">Репер EtherScope 2-RX</string>
+    <string name="wear_notif_text">Передача радиозамеров на смартфон</string>
+</resources>

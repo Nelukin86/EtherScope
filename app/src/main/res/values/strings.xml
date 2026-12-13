@@ -1,0 +1,246 @@
+<resources>
+    <string name="app_name">EtherScope</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_subtitle">3D RF Locator, AR Viewfinder, Drone ID &amp; Magnetic/Acoustic Pinpointer</string>
+    <string name="onboarding_perm_title">Required Permissions (Android 12+)</string>
+    <string name="onboarding_perm_body">• Bluetooth Scan (without neverForLocation) — detects AirTag, SmartTag, Continuity, Swift Pair, Fast Pair &amp; Open Drone ID (0xFFFA).\n• Fine Location &amp; Nearby Wi-Fi — reads RSSI, dual-band wall attenuation, Wi-Fi Aware NAN &amp; 802.11mc RTT.\n• Physical Activity — inertial PDR step counter for 3D particle filter convergence.</string>
+    <string name="onboarding_grant_btn">Grant Permissions</string>
+    <string name="onboarding_sim_btn">Open Demo Bench (Simulation Mode)</string>
+
+    <!-- Top Bar & Banners -->
+    <string name="subtitle_sonar_sim">MW2 Sonar · SIM</string>
+    <string name="subtitle_sonar">MW2 Tactical Sonar</string>
+    <string name="subtitle_sim_active">Simulation Mode active</string>
+    <string name="cd_anchor_watch">2-RX Anchor &amp; Watch</string>
+    <string name="chip_2rx_anchor">2-RX</string>
+    <string name="cd_baseline_filter">Clean Air (Baseline Filter)</string>
+    <string name="cd_simulation_mode">Simulation Mode</string>
+    <string name="cd_reset_origin">Reset Origin (0,0,0)</string>
+    <string name="cd_settings">Settings</string>
+    <string name="baseline_banner_active">Baseline active: %1$d background sources hidden</string>
+    <string name="baseline_reset_action">Reset</string>
+    <string name="tracker_alert_banner">Tracker Alert: %1$s within 5 m for over 2 min</string>
+    <string name="tracker_badge_warning">Tracker &lt;5m (%1$dm)</string>
+
+    <!-- Telemetry -->
+    <string name="telemetry_sources">Sources</string>
+    <string name="telemetry_air_rate">Air (pkt/s)</string>
+    <string name="telemetry_pdr_steps">PDR Steps</string>
+
+    <!-- Display Modes & Filters -->
+    <string name="mode_radar">Radar</string>
+    <string name="mode_ar">AR Cam</string>
+    <string name="mode_pinpointer">Pinpoint</string>
+    <string name="mode_list_count">List (%1$d)</string>
+    <string name="mode_spectrum">Spectrum</string>
+    <string name="filter_all">ALL</string>
+    <string name="filter_ble">BLE</string>
+    <string name="filter_wifi_24">Wi-Fi 2.4</string>
+    <string name="filter_wifi_5_6">Wi-Fi 5/6</string>
+
+    <!-- Simulation Controls -->
+    <string name="sim_pose_format">Pose (%1$.1f, %2$.1f, %3$.1f) m · %4$d°</string>
+    <string name="sim_hint_targets">7 virtual emitters (incl. Open Drone ID &amp; Dual-Band Wall AP)</string>
+    <string name="sim_btn_step">Step</string>
+    <string name="sim_btn_rotate_15">15°</string>
+
+    <!-- Radar Viewport & Canvas -->
+    <string name="scale_meters_int">%1$dm</string>
+    <string name="scale_half_meter">0.5m</string>
+    <string name="cd_unmute_sonar">Unmute sonar audio</string>
+    <string name="cd_mute_sonar">Mute sonar audio</string>
+    <string name="cd_radar_fullscreen">Fullscreen radar</string>
+    <string name="cd_radar_exit_fullscreen">Exit fullscreen</string>
+    <string name="radar_head_up">▲ Head-Up</string>
+    <string name="radar_north_up">North-Up</string>
+    <string name="radar_head_up_120">▲ 120°</string>
+    <string name="hud_telemetry_format">%1$d src · %2$d pkt/s · %3$d PDR</string>
+    <string name="hud_mode_360">360°</string>
+    <string name="hud_mode_120">MW2 120°</string>
+    <string name="hud_band_24_short">2.4G</string>
+    <string name="hud_band_56_short">5/6G</string>
+    <string name="radar_badge_2rx">2-RX Anchor Active</string>
+    <string name="radar_marker_anchor">ANCHOR</string>
+    <string name="drone_label_tag">DRONE</string>
+    <string name="pilot_label_tag">PILOT</string>
+    <string name="radar_in_range_summary">Within %1$sm: %2$d of %3$d</string>
+    <string name="legend_sonar_sector">SONAR ±60°</string>
+    <string name="legend_contact_ping">CONTACT PING</string>
+    <string name="legend_locked">LOCKED</string>
+    <string name="legend_geiger_lock">Geiger Lock</string>
+    <string name="unit_meters_short">m</string>
+    <string name="unit_seconds_short">s</string>
+
+    <!-- 3D Elevation Tiers & Dual-Band Wall Obstacles -->
+    <string name="tier_floor">Floor / Low tier</string>
+    <string name="tier_desk">Desk level</string>
+    <string name="tier_ceiling">Upper tier / Ceiling</string>
+    <string name="wall_los">Line of Sight (LOS)</string>
+    <string name="wall_partition">Partition / Door</string>
+    <string name="wall_one_solid">1 Solid Wall</string>
+    <string name="wall_multi_concrete">2+ Concrete Walls</string>
+
+    <!-- AR Viewfinder -->
+    <string name="ar_figure8_hint">Trace a smooth figure-8 at arm\'s length for 3D height triangulation</string>
+    <string name="ar_perm_title">Camera Access for AR Viewfinder</string>
+    <string name="ar_perm_desc">Projects 3D radio emitter markers, wall attenuation badges, and UAV trajectories directly onto the live camera feed.</string>
+    <string name="ar_perm_btn">Enable Camera</string>
+    <string name="ar_sim_hud_badge">3D AR Projection · Z=%1$.2fm</string>
+    <string name="ar_offscreen_lock_format">Turn toward %1$s (%2$.1fm)</string>
+
+    <!-- Last-Meter Pinpointer (Magnetic + Stereo Acoustic TDOA) -->
+    <string name="pinpointer_open_cta">Last-Meter Pinpointer (Mag + TDOA)</string>
+    <string name="pinpointer_target_header">Inspecting close-range target: %1$s (%2$.1f m)</string>
+    <string name="mag_probe_title">Uncalibrated Magnetic Probe (µT)</string>
+    <string name="mag_probe_uncal">RAW UNCALIBRATED 3D FLUX</string>
+    <string name="mag_probe_cal">CALIBRATED FALLBACK</string>
+    <string name="mag_btn_tare">Calibrate Zero (Tare)</string>
+    <string name="mag_peak_format">Peak: %1$.1f µT</string>
+    <string name="mag_grad_format">dB/dt: %1$+.1f µT/s</string>
+    <string name="mag_waveform_label">10 s Magnetic Anomaly Waveform (detects AirTag speakers, Qi2 magnets &amp; hidden coils)</string>
+    <string name="acoustic_title">Acoustic &amp; Ultrasonic TDOA</string>
+    <string name="acoustic_subtitle">48 kHz dual-mic Radix-2 FFT + GCC-PHAT phase cross-correlation</string>
+    <string name="acoustic_perm_btn">Grant Microphone for TDOA</string>
+    <string name="acoustic_ultrasonic_alert">ULTRASONIC BEACON %1$.1f kHz</string>
+    <string name="acoustic_piezo_alert">PIEZO TRACKER %1$.1f kHz</string>
+    <string name="acoustic_listening">Listening: 2.5–4.5 kHz piezo &amp; 17.5–22.0 kHz ultrasonic bands</string>
+    <string name="acoustic_angle_format">Arrival: %1$+.0f° (τ = %2$+.1f smp)</string>
+
+    <!-- Cooperative 2-RX Anchor & Watch Dialog -->
+    <string name="anchor_dialog_title">Cooperative 2-RX Anchor &amp; Watch</string>
+    <string name="anchor_dialog_desc">Place a Wear OS watch or a 2nd Android phone on a table and drop an Anchor at its position for instant dual-sphere 3D trilateration.</string>
+    <string name="anchor_status_active">Anchor placed at (%1$.1f, %2$.1f, %3$.1f) m</string>
+    <string name="anchor_status_idle">No stationary Anchor placed yet</string>
+    <string name="anchor_watch_connected_format">Wear OS nodes: %1$d · Peer packets: %2$d</string>
+    <string name="anchor_btn_drop">Drop Anchor Here</string>
+    <string name="anchor_btn_clear">Clear Anchor</string>
+    <string name="anchor_udp_sender_title">Broadcast as UDP Anchor Node</string>
+    <string name="anchor_udp_sender_desc">Sends 4 Hz RF telemetry over Multicast 239.255.77.88:47788 to another phone</string>
+
+    <!-- Device List, Search & Sort -->
+    <string name="list_empty_scanning">Scanning radio spectrum…</string>
+    <string name="list_empty_filtered">No matching radio sources</string>
+    <string name="list_search_placeholder">Search SSID, name, MAC, or vendor…</string>
+    <string name="list_sort_distance">Distance</string>
+    <string name="list_sort_signal">Signal dBm</string>
+    <string name="list_filter_in_scale">In scale only</string>
+    <string name="badge_mac_rotated">MAC Rotated</string>
+    <string name="badge_mac_rotated_count">MAC Rotated (%1$d)</string>
+    <string name="badge_rtt">802.11mc RTT</string>
+    <string name="badge_coasting_age">Coast %1$ds</string>
+    <string name="distance_with_std_format">%1$.1f ± %2$.1f m</string>
+    <string name="hidden_ssid">&lt;Hidden SSID&gt;</string>
+
+    <!-- Wi-Fi Channel Spectrum Analyzer -->
+    <string name="spectrum_24_title">2.4 GHz Band (Channels 1–13)</string>
+    <string name="spectrum_24_subtitle">20 / 40 MHz overlapping spectral masks</string>
+    <string name="spectrum_5_title">5 / 6 GHz Band (UNII Channels)</string>
+    <string name="spectrum_5_subtitle">20 / 40 / 80 / 160 MHz wide channel occupancy</string>
+    <string name="spectrum_recommend_24">Best 2.4 GHz channel: Ch %1$d (lowest interference)</string>
+    <string name="spectrum_recommend_5">Best 5 GHz channel: Ch %1$d (cleanest slot)</string>
+    <string name="spectrum_no_aps">No active Wi-Fi APs captured in this band yet</string>
+    <string name="spectrum_ap_count_format">%1$d APs</string>
+
+    <!-- Target Detail Bottom Sheet -->
+    <string name="detail_rssi_kalman">RSSI (Kalman)</string>
+    <string name="detail_raw_rssi_format">Raw %1$d dBm</string>
+    <string name="detail_rtt_distance">RTT Range</string>
+    <string name="detail_distance">Distance</string>
+    <string name="detail_std_format">± %1$.1f m SD</string>
+    <string name="detail_bearing">Bearing / Elev</string>
+    <string name="detail_packets_format">%1$d pkts</string>
+    <string name="detail_stop_geiger_format">Stop Geiger Mode (%1$.1f Hz)</string>
+    <string name="detail_start_geiger">Start Geiger Mode (Target Lock)</string>
+    <string name="tab_overview">Overview</string>
+    <string name="tab_body_shadow">360° Shadow</string>
+    <string name="tab_raw_hex">RAW HEX</string>
+    <string name="overview_aligned">Source straight ahead</string>
+    <string name="overview_direction">Bearing to source</string>
+    <string name="overview_geiger_active_format">Tactile clicks active · %1$.1f Hz</string>
+    <string name="overview_geiger_hint">Enable Geiger Mode for 1–10 Hz haptic guidance</string>
+    <string name="overview_prev_macs_format">Previous MACs: %1$s</string>
+    <string name="overview_signal_30s">Signal Dynamics (30 s)</string>
+    <string name="drone_card_title">ASTM F3411 Open Drone ID Telemetry</string>
+    <string name="drone_coords_format">UAV GNSS: %1$.6f, %2$.6f • AGL %3$.1f m • %4$.1f m/s</string>
+    <string name="drone_pilot_coords_format">Operator / Pilot: %1$.6f, %2$.6f (%3$.1f m, az %4$.0f°)</string>
+    <string name="lci_card_title">IEEE 802.11k/v Location Info</string>
+    <string name="detail_wall_format">Barrier: %1$s (Δ %2$+.1f dB · n=%3$.2f)</string>
+    <string name="shadow_title">Stationary 360° Direction Finding (36 × 10° bins)</string>
+    <string name="shadow_description">Hold the phone close to your chest and slowly rotate 360° in place. The human torso attenuates 2.4 / 5 GHz signals by 6–10 dB when the emitter is behind your back, collapsing the particle ring without walking.</string>
+    <string name="shadow_start_btn_format">Start 360° Scan (%1$s)</string>
+    <string name="shadow_filled_bins_format">Filled %1$d of 36 sectors</string>
+    <string name="shadow_rotate_hint">Rotate smoothly in place holding phone at chest level.</string>
+    <string name="shadow_depth_format">Shadow depth: -%1$.1f dB</string>
+    <string name="shadow_apply_btn">Apply Bearing</string>
+    <string name="shadow_cancel_btn">Cancel</string>
+    <string name="hex_wifi_title">IEEE 802.11 Beacon / Probe</string>
+    <string name="hex_wifi_body_format">BSSID: %1$s\nSSID: %2$s\nChannel: %3$s\n802.11mc RTT Responder: %4$s</string>
+    <string name="yes_label">Yes</string>
+    <string name="no_label">No</string>
+    <string name="hex_ble_pdu_header_format">BLE PDU (%1$d bytes) · [Len] [Type] [Payload]</string>
+
+    <!-- Settings Dialog & Export -->
+    <string name="settings_title">EtherScope Settings</string>
+    <string name="settings_language_title">Interface Language</string>
+    <string name="settings_lang_system">System</string>
+    <string name="settings_lang_ru">Русский</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_theme_dynamic">Dynamic Material You</string>
+    <string name="settings_theme_oled">OLED Tactical</string>
+    <string name="settings_theme_desc">Android 12+ dynamic wallpaper accents or deep tactical dark palette</string>
+    <string name="settings_sonar_title">Tactical Sonar 120° (MW2 HUD)</string>
+    <string name="settings_sonar_desc">Forward sector HUD with procedural PCM audio &amp; phosphor afterglow</string>
+    <string name="settings_path_loss_title">Path-Loss Exponent (n)</string>
+    <string name="settings_path_loss_hint">2.0 — open hall · 2.4 — office/apartment · 3.3+ — concrete walls</string>
+    <string name="settings_sim_title">Demo Bench (Simulation Mode)</string>
+    <string name="settings_sim_desc">7 virtual RF emitters (incl. UAV Remote ID) + step &amp; heading controls</string>
+    <string name="settings_export_title">Export Airspace Snapshot</string>
+    <string name="settings_export_desc">Share captured targets, 3D coordinates, and RAW HEX dumps via system sheet</string>
+    <string name="settings_export_json">Export JSON</string>
+    <string name="settings_export_csv">Export CSV</string>
+    <string name="export_chooser_title">Export EtherScope Snapshot</string>
+    <string name="settings_rtt_supported">IEEE 802.11mc Wi-Fi RTT supported by hardware</string>
+    <string name="settings_rtt_unavailable">802.11mc Wi-Fi RTT unavailable (Kalman RSSI trilateration active)</string>
+    <string name="settings_wifi_throttle_title">Wi-Fi Scan Limit</string>
+    <string name="settings_wifi_throttle_desc">Android limits background Wi-Fi scans to 4 every 2 minutes unless disabled via Shizuku or ADB.</string>
+    <string name="wifi_badge_turbo">Turbo 1.5s • Unthrottled</string>
+    <string name="wifi_badge_throttled">OS Throttled: 4 / 2 min</string>
+    <string name="shizuku_switch_title">Wi-Fi Turbo Scan (Shizuku)</string>
+    <string name="shizuku_switch_desc">Polls nearby Access Points every 1.5 s via privileged UserService</string>
+    <string name="shizuku_btn_one_tap">Unlock in 1 Tap (Shizuku)</string>
+    <string name="shizuku_btn_start_service">Start Shizuku Service</string>
+    <string name="shizuku_not_installed_hint">Shizuku manager is not installed — use the ADB command fallback below.</string>
+    <string name="settings_adb_fallback_label">Manual ADB fallback:</string>
+    <string name="settings_adb_copied">Command copied</string>
+    <string name="settings_adb_copy">Copy ADB command</string>
+    <string name="settings_done">Done</string>
+
+    <!-- Device Ecosystems -->
+    <string name="eco_open_drone">Open Drone ID (UAV)</string>
+    <string name="eco_airpods">Apple AirPods / Beats</string>
+    <string name="eco_airtag">Apple AirTag / FindMy</string>
+    <string name="eco_smarttag">SmartTag / Tile Tracker</string>
+    <string name="eco_apple_nearby">Apple iPhone / Mac</string>
+    <string name="eco_apple_handoff">Apple Handoff</string>
+    <string name="eco_apple_airdrop">Apple AirDrop</string>
+    <string name="eco_apple_other">Apple Continuity</string>
+    <string name="eco_swift_pair">Microsoft Swift Pair</string>
+    <string name="eco_fast_pair">Google Fast Pair</string>
+    <string name="eco_wifi_aware">Wi-Fi Aware NAN Peer</string>
+    <string name="eco_wifi_rtt">Wi-Fi 802.11mc RTT AP</string>
+    <string name="eco_wifi_ap">Wi-Fi Access Point</string>
+    <string name="eco_smart_watch">Smart Watch / Wearable</string>
+    <string name="eco_audio">Wireless Audio</string>
+    <string name="eco_smart_tv">Smart TV / Media</string>
+    <string name="eco_ip_camera">IP Camera / IoT</string>
+    <string name="eco_generic_ble">BLE Peripheral</string>
+
+    <!-- Private MAC & Vendor Labels -->
+    <string name="vendor_ble_rpa">Private MAC (BLE RPA)</string>
+    <string name="vendor_ble_static">Private MAC (BLE Static)</string>
+    <string name="vendor_ble_nrpa">Private MAC (BLE NRPA)</string>
+    <string name="vendor_wifi_private">Private / Virtual BSSID</string>
+    <string name="vendor_wifi_generic">Wi-Fi AP Vendor</string>
+    <string name="vendor_unknown">Unknown Vendor</string>
+</resources>

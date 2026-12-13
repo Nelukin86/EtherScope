@@ -1,0 +1,12 @@
+EtherScope
+Copyright (c) 2026 Nelukin86
+
+This product is licensed under the Apache License, Version 2.0.
+See the LICENSE file in the root directory of this repository for details.
+
+Third-Party Components:
+- AndroidX, Jetpack Compose, Wear Compose & CameraX (Apache License 2.0)
+- Kotlin Standard Library & Kotlinx Coroutines (Apache License 2.0)
+- Shizuku API (MIT License — https://github.com/RikkaApps/Shizuku-API)
+- Google Play Services Wearable SDK (Android Software Development Kit License)
+- Google ARCore SDK (ARCore Additional Terms of Service)

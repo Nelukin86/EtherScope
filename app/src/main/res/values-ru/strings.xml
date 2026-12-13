@@ -1,0 +1,246 @@
+<resources>
+    <string name="app_name">EtherScope</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_subtitle">3D/AR-локатор, детектор стен, декодер БПЛА и магнитно-акустический пинпоинтер</string>
+    <string name="onboarding_perm_title">Необходимые разрешения Android 12+</string>
+    <string name="onboarding_perm_body">• Bluetooth Scan (без фильтра neverForLocation) — обнаружение AirTag, SmartTag, Continuity, Swift Pair, Fast Pair и дронов Open Drone ID (0xFFFA).\n• Геолокация и Wi-Fi поблизости — чтение RSSI, двухдиапазонный анализ стен, Wi-Fi Aware NAN и дальнометрия 802.11mc RTT.\n• Физическая активность — инерциальный шагомер PDR для сходимости 3D фильтра частиц.</string>
+    <string name="onboarding_grant_btn">Предоставить разрешения</string>
+    <string name="onboarding_sim_btn">Открыть демо-режим (Simulation Mode)</string>
+
+    <!-- Top Bar & Banners -->
+    <string name="subtitle_sonar_sim">MW2 Сонар · SIM</string>
+    <string name="subtitle_sonar">MW2 Тактический сонар</string>
+    <string name="subtitle_sim_active">Simulation Mode активен</string>
+    <string name="cd_anchor_watch">2-RX Репер и Часы</string>
+    <string name="chip_2rx_anchor">2-RX</string>
+    <string name="cd_baseline_filter">Чистый эфир (снимок фона)</string>
+    <string name="cd_simulation_mode">Simulation Mode</string>
+    <string name="cd_reset_origin">Сброс координат (0,0,0)</string>
+    <string name="cd_settings">Настройки</string>
+    <string name="baseline_banner_active">Чистый эфир: скрыто фоновых источников — %1$d</string>
+    <string name="baseline_reset_action">Сбросить</string>
+    <string name="tracker_alert_banner">Внимание: трекер %1$s ближе 5 м более 2 мин</string>
+    <string name="tracker_badge_warning">Трекер &lt;5м (%1$d мин)</string>
+
+    <!-- Telemetry -->
+    <string name="telemetry_sources">Источники</string>
+    <string name="telemetry_air_rate">Эфир (pkt/s)</string>
+    <string name="telemetry_pdr_steps">Шаги PDR</string>
+
+    <!-- Display Modes & Filters -->
+    <string name="mode_radar">Радар</string>
+    <string name="mode_ar">AR-Камера</string>
+    <string name="mode_pinpointer">Пинпоинтер</string>
+    <string name="mode_list_count">Список (%1$d)</string>
+    <string name="mode_spectrum">Спектр</string>
+    <string name="filter_all">ВСЕ</string>
+    <string name="filter_ble">BLE</string>
+    <string name="filter_wifi_24">Wi-Fi 2.4</string>
+    <string name="filter_wifi_5_6">Wi-Fi 5/6</string>
+
+    <!-- Simulation Controls -->
+    <string name="sim_pose_format">Поза (%1$.1f, %2$.1f, %3$.1f) м · %4$d°</string>
+    <string name="sim_hint_targets">7 виртуальных целей (включая БПЛА Open Drone ID и стену)</string>
+    <string name="sim_btn_step">Шаг</string>
+    <string name="sim_btn_rotate_15">15°</string>
+
+    <!-- Radar Viewport & Canvas -->
+    <string name="scale_meters_int">%1$dм</string>
+    <string name="scale_half_meter">0.5м</string>
+    <string name="cd_unmute_sonar">Включить звук сонара</string>
+    <string name="cd_mute_sonar">Отключить звук сонара</string>
+    <string name="cd_radar_fullscreen">На весь экран</string>
+    <string name="cd_radar_exit_fullscreen">Свернуть радар</string>
+    <string name="radar_head_up">▲ Head-Up</string>
+    <string name="radar_north_up">North-Up</string>
+    <string name="radar_head_up_120">▲ 120°</string>
+    <string name="hud_telemetry_format">%1$d цел · %2$d pkt/s · %3$d шаг</string>
+    <string name="hud_mode_360">360°</string>
+    <string name="hud_mode_120">MW2 120°</string>
+    <string name="hud_band_24_short">2.4G</string>
+    <string name="hud_band_56_short">5/6G</string>
+    <string name="radar_badge_2rx">2-RX Anchor Active</string>
+    <string name="radar_marker_anchor">РЕПЕР</string>
+    <string name="drone_label_tag">DRONE</string>
+    <string name="pilot_label_tag">PILOT</string>
+    <string name="radar_in_range_summary">В радиусе %1$sм: %2$d из %3$d</string>
+    <string name="legend_sonar_sector">СОНАР ±60°</string>
+    <string name="legend_contact_ping">ОТКЛИК</string>
+    <string name="legend_locked">ЗАХВАТ</string>
+    <string name="legend_geiger_lock">Geiger Lock</string>
+    <string name="unit_meters_short">м</string>
+    <string name="unit_seconds_short">с</string>
+
+    <!-- 3D Elevation Tiers & Dual-Band Wall Obstacles -->
+    <string name="tier_floor">Нижний ярус / пол</string>
+    <string name="tier_desk">Уровень стола</string>
+    <string name="tier_ceiling">Верхний ярус / потолок</string>
+    <string name="wall_los">Прямая видимость (LOS)</string>
+    <string name="wall_partition">Перегородка / дверь</string>
+    <string name="wall_one_solid">1 капитальная стена</string>
+    <string name="wall_multi_concrete">2+ бетонные стены</string>
+
+    <!-- AR Viewfinder -->
+    <string name="ar_figure8_hint">Опишите смартфоном плавную восьмёрку на вытянутой руке для 3D-триангуляции по высоте</string>
+    <string name="ar_perm_title">Доступ к камере для AR-видоискателя</string>
+    <string name="ar_perm_desc">Отрисовывает тактические 3D-маркеры радиоцелей, ярусы высоты и траектории БПЛА поверх видеопотока камеры.</string>
+    <string name="ar_perm_btn">Включить камеру</string>
+    <string name="ar_sim_hud_badge">3D AR-проекция · Z=%1$.2fм</string>
+    <string name="ar_offscreen_lock_format">Доверните к %1$s (%2$.1fм)</string>
+
+    <!-- Last-Meter Pinpointer (Magnetic + Stereo Acoustic TDOA) -->
+    <string name="pinpointer_open_cta">Пинпоинтер последнего метра</string>
+    <string name="pinpointer_target_header">Контактный досмотр цели: %1$s (%2$.1f м)</string>
+    <string name="mag_probe_title">Некалиброванный магнитный щуп (мкТл)</string>
+    <string name="mag_probe_uncal">RAW UNCALIBRATED 3D FLUX</string>
+    <string name="mag_probe_cal">КАЛИБРОВАННЫЙ ФОЛБЭК</string>
+    <string name="mag_btn_tare">Калибровать ноль (Tare)</string>
+    <string name="mag_peak_format">Пик: %1$.1f мкТл</string>
+    <string name="mag_grad_format">Град.: %1$+.1f мкТл/с</string>
+    <string name="mag_waveform_label">Осциллограмма возмущений за 10 с (динамики AirTag, магниты Qi2, катушки скрытых камер)</string>
+    <string name="acoustic_title">Акустический / УЗ-пеленг (TDOA)</string>
+    <string name="acoustic_subtitle">Стерео 48 kHz · Radix-2 FFT + фазовая корреляция GCC-PHAT</string>
+    <string name="acoustic_perm_btn">Разрешить микрофон для TDOA</string>
+    <string name="acoustic_ultrasonic_alert">УЗ-МАЯК %1$.1f кГц</string>
+    <string name="acoustic_piezo_alert">ПЬЕЗО-СИГНАЛ %1$.1f кГц</string>
+    <string name="acoustic_listening">Контроль полос: 2.5–4.5 кГц (метки) и 17.5–22.0 кГц (ультразвук)</string>
+    <string name="acoustic_angle_format">Пеленг звука: %1$+.0f° (τ = %2$+.1f сэмпл.)</string>
+
+    <!-- Cooperative 2-RX Anchor & Watch Dialog -->
+    <string name="anchor_dialog_title">Кооперативный 2-RX Репер и Часы</string>
+    <string name="anchor_dialog_desc">Положите часы Wear OS или второй смартфон на стол и зафиксируйте точку репера для мгновенной двухточечной 3D-трилатерации.</string>
+    <string name="anchor_status_active">Репер установлен в (%1$.1f, %2$.1f, %3$.1f) м</string>
+    <string name="anchor_status_idle">Стационарный репер пока не установлен</string>
+    <string name="anchor_watch_connected_format">Часы Wear OS: %1$d · Пакетов репера: %2$d</string>
+    <string name="anchor_btn_drop">Установить репер здесь (Drop Anchor)</string>
+    <string name="anchor_btn_clear">Сбросить репер</string>
+    <string name="anchor_udp_sender_title">Вещать как UDP-репер в локальной сети</string>
+    <string name="anchor_udp_sender_desc">Отправляет телеметрию 4 Гц по Multicast 239.255.77.88:47788 на второй смартфон</string>
+
+    <!-- Device List, Search & Sort -->
+    <string name="list_empty_scanning">Сканирование радиоэфира…</string>
+    <string name="list_empty_filtered">Подходящих радиоисточников не найдено</string>
+    <string name="list_search_placeholder">Поиск по SSID, имени, MAC или вендору…</string>
+    <string name="list_sort_distance">Дистанция</string>
+    <string name="list_sort_signal">Сигнал dBm</string>
+    <string name="list_filter_in_scale">Только в масштабе</string>
+    <string name="badge_mac_rotated">Ротация MAC</string>
+    <string name="badge_mac_rotated_count">Ротация MAC (%1$d)</string>
+    <string name="badge_rtt">802.11mc RTT</string>
+    <string name="badge_coasting_age">След %1$dс</string>
+    <string name="distance_with_std_format">%1$.1f ± %2$.1f м</string>
+    <string name="hidden_ssid">&lt;Скрытый SSID&gt;</string>
+
+    <!-- Wi-Fi Channel Spectrum Analyzer -->
+    <string name="spectrum_24_title">Диапазон 2.4 GHz (Каналы 1–13)</string>
+    <string name="spectrum_24_subtitle">Спектральные маски перекрытия полос 20 / 40 MHz</string>
+    <string name="spectrum_5_title">Диапазон 5 / 6 GHz (UNII-каналы)</string>
+    <string name="spectrum_5_subtitle">Загруженность широких каналов 20 / 40 / 80 / 160 MHz</string>
+    <string name="spectrum_recommend_24">Рекомендуемый канал 2.4 GHz: Ch %1$d (минимум помех)</string>
+    <string name="spectrum_recommend_5">Рекомендуемый канал 5 GHz: Ch %1$d (свободный слот)</string>
+    <string name="spectrum_no_aps">Точки доступа Wi-Fi в этом диапазоне пока не обнаружены</string>
+    <string name="spectrum_ap_count_format">%1$d ТД</string>
+
+    <!-- Target Detail Bottom Sheet -->
+    <string name="detail_rssi_kalman">RSSI (Калман)</string>
+    <string name="detail_raw_rssi_format">Сырой %1$d dBm</string>
+    <string name="detail_rtt_distance">RTT дальность</string>
+    <string name="detail_distance">Дистанция</string>
+    <string name="detail_std_format">± %1$.1f м СКО</string>
+    <string name="detail_bearing">Пеленг / Угол</string>
+    <string name="detail_packets_format">%1$d пак.</string>
+    <string name="detail_stop_geiger_format">Остановить Geiger Mode (%1$.1f Гц)</string>
+    <string name="detail_start_geiger">Запустить Geiger Mode (Захват цели)</string>
+    <string name="tab_overview">Обзор</string>
+    <string name="tab_body_shadow">360° Тень</string>
+    <string name="tab_raw_hex">RAW HEX</string>
+    <string name="overview_aligned">Источник прямо по курсу</string>
+    <string name="overview_direction">Направление на источник</string>
+    <string name="overview_geiger_active_format">Тактильный отклик активен · %1$.1f Гц</string>
+    <string name="overview_geiger_hint">Включите Geiger Mode для виброотклика 1–10 Гц</string>
+    <string name="overview_prev_macs_format">Предыдущие MAC: %1$s</string>
+    <string name="overview_signal_30s">Динамика сигнала (30 сек)</string>
+    <string name="drone_card_title">Телеметрия БПЛА Open Drone ID (ASTM F3411)</string>
+    <string name="drone_coords_format">БПЛА GNSS: %1$.6f, %2$.6f • Высота %3$.1f м • %4$.1f м/с</string>
+    <string name="drone_pilot_coords_format">Оператор с пультом: %1$.6f, %2$.6f (%3$.1f м, аз. %4$.0f°)</string>
+    <string name="lci_card_title">Геоданные IEEE 802.11k/v LCI</string>
+    <string name="detail_wall_format">Преграда: %1$s (Δ %2$+.1f дБ · n=%3$.2f)</string>
+    <string name="shadow_title">Круговая пеленгация на месте (36 секторов по 10°)</string>
+    <string name="shadow_description">Прижмите смартфон к груди и медленно повернитесь вокруг своей оси на 360°. Тело человека ослабляет сигнал 2.4 / 5 GHz на 6–10 дБ, когда источник оказывается за спиной, что позволяет сжать облако частиц без ходьбы.</string>
+    <string name="shadow_start_btn_format">Начать 360° скан (%1$s)</string>
+    <string name="shadow_filled_bins_format">Заполнено %1$d из 36 секторов</string>
+    <string name="shadow_rotate_hint">Плавно поворачивайтесь на месте с телефоном у груди.</string>
+    <string name="shadow_depth_format">Глубина тени: -%1$.1f дБ</string>
+    <string name="shadow_apply_btn">Применить пеленг</string>
+    <string name="shadow_cancel_btn">Отмена</string>
+    <string name="hex_wifi_title">Радиокадр IEEE 802.11</string>
+    <string name="hex_wifi_body_format">BSSID: %1$s\nSSID: %2$s\nКанал: %3$s\n802.11mc RTT Responder: %4$s</string>
+    <string name="yes_label">Да</string>
+    <string name="no_label">Нет</string>
+    <string name="hex_ble_pdu_header_format">BLE PDU (%1$d байт) · [Len] [Type] [Payload]</string>
+
+    <!-- Settings Dialog & Export -->
+    <string name="settings_title">Настройки EtherScope</string>
+    <string name="settings_language_title">Язык интерфейса</string>
+    <string name="settings_lang_system">System</string>
+    <string name="settings_lang_ru">Русский</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_theme_dynamic">Dynamic Material You</string>
+    <string name="settings_theme_oled">OLED Tactical</string>
+    <string name="settings_theme_desc">Системные акценты Android 12+ или глубокая тёмная палитра</string>
+    <string name="settings_sonar_title">Тактический сонар 120° (MW2 HUD)</string>
+    <string name="settings_sonar_desc">Сектор переднего обзора с процедурным PCM-звуком и послесвечением</string>
+    <string name="settings_path_loss_title">Коэффициент затухания (n)</string>
+    <string name="settings_path_loss_hint">2.0 — открытый зал · 2.4 — офис/квартира · 3.3+ — капитальные стены</string>
+    <string name="settings_sim_title">Демо-стенд (Simulation Mode)</string>
+    <string name="settings_sim_desc">7 виртуальных целей (включая БПЛА Remote ID) + ручной шаг и поворот</string>
+    <string name="settings_export_title">Экспорт слепка эфира</string>
+    <string name="settings_export_desc">Отправка перехваченных целей, 3D-координат и RAW HEX через системное меню</string>
+    <string name="settings_export_json">Экспорт JSON</string>
+    <string name="settings_export_csv">Экспорт CSV</string>
+    <string name="export_chooser_title">Экспорт слепка эфира EtherScope</string>
+    <string name="settings_rtt_supported">IEEE 802.11mc Wi-Fi RTT поддерживается устройством</string>
+    <string name="settings_rtt_unavailable">802.11mc Wi-Fi RTT недоступен (активна калмановская RSSI-трилатерация)</string>
+    <string name="settings_wifi_throttle_title">Лимит сканирования Wi-Fi</string>
+    <string name="settings_wifi_throttle_desc">По умолчанию Android ограничивает опрос Wi-Fi до 4 раз в 2 минуты до снятия лимита через Shizuku или ADB.</string>
+    <string name="wifi_badge_turbo">Turbo 1.5s • Без лимита</string>
+    <string name="wifi_badge_throttled">Лимит ОС: 4 скана / 2 мин</string>
+    <string name="shizuku_switch_title">Турбо-сканирование Wi-Fi (Shizuku)</string>
+    <string name="shizuku_switch_desc">Непрерывный опрос точек доступа каждые 1.5 с через UserService</string>
+    <string name="shizuku_btn_one_tap">Снять лимит в 1 тап (Shizuku)</string>
+    <string name="shizuku_btn_start_service">Запустить службу Shizuku</string>
+    <string name="shizuku_not_installed_hint">Менеджер Shizuku не установлен — воспользуйтесь резервной командой ADB ниже.</string>
+    <string name="settings_adb_fallback_label">Резервная команда ADB:</string>
+    <string name="settings_adb_copied">Команда скопирована</string>
+    <string name="settings_adb_copy">Скопировать команду ADB</string>
+    <string name="settings_done">Готово</string>
+
+    <!-- Device Ecosystems -->
+    <string name="eco_open_drone">Дрон Open Drone ID (БПЛА)</string>
+    <string name="eco_airpods">Apple AirPods / Beats</string>
+    <string name="eco_airtag">Apple AirTag / FindMy</string>
+    <string name="eco_smarttag">Трекер SmartTag / Tile</string>
+    <string name="eco_apple_nearby">Apple iPhone / Mac</string>
+    <string name="eco_apple_handoff">Apple Handoff</string>
+    <string name="eco_apple_airdrop">Apple AirDrop</string>
+    <string name="eco_apple_other">Apple Continuity</string>
+    <string name="eco_swift_pair">Microsoft Swift Pair</string>
+    <string name="eco_fast_pair">Google Fast Pair</string>
+    <string name="eco_wifi_aware">Узел Wi-Fi Aware NAN</string>
+    <string name="eco_wifi_rtt">Точка доступа Wi-Fi RTT</string>
+    <string name="eco_wifi_ap">Точка доступа Wi-Fi</string>
+    <string name="eco_smart_watch">Смарт-часы / Браслет</string>
+    <string name="eco_audio">Беспроводное аудио</string>
+    <string name="eco_smart_tv">Smart TV / Медиа</string>
+    <string name="eco_ip_camera">IP-камера / IoT</string>
+    <string name="eco_generic_ble">BLE-периферия</string>
+
+    <!-- Private MAC & Vendor Labels -->
+    <string name="vendor_ble_rpa">Приватный MAC (BLE RPA)</string>
+    <string name="vendor_ble_static">Приватный MAC (BLE Static)</string>
+    <string name="vendor_ble_nrpa">Приватный MAC (BLE NRPA)</string>
+    <string name="vendor_wifi_private">Приватный / Виртуальный BSSID</string>
+    <string name="vendor_wifi_generic">Производитель ТД Wi-Fi</string>
+    <string name="vendor_unknown">Неизвестный вендор</string>
+</resources>
